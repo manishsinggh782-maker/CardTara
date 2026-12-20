@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+    --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+    --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf8f4;
+    color: #111917;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  html.dark body {
+    background-color: #0b1210;
+    color: #f4f3ef;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, kbd, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible high-contrast forest emerald focus indicator */
+:focus-visible {
+  outline: 2px solid #0f3d34;
+  outline-offset: 2px;
+}
+
+html.dark :focus-visible {
+  outline-color: #34d399;
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #coloring-print-sheet,
+  #coloring-print-sheet *,
+  #worksheet-print-sheet,
+  #worksheet-print-sheet * {
+    visibility: visible !important;
+  }
+  #coloring-print-sheet,
+  #worksheet-print-sheet {
+    position: fixed !important;
+    inset: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+}

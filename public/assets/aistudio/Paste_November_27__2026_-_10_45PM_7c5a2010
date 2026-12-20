@@ -1,0 +1,1739 @@
+
+PROJECT NAME: CopyTara
+
+WEBSITE URL:
+https://copytara.pdftara.com
+
+PARENT BRAND:
+PDFTara
+
+TAGLINE:
+Copy. Create. Express.
+
+==================================================
+PROJECT GOAL
+==================================================
+
+Build a complete, premium, modern, production-ready global
+website called CopyTara.
+
+CopyTara is a free creative copy-paste and online utility
+platform for emojis, Unicode symbols, aesthetic text,
+nicknames, social media bios, kaomoji, invisible text,
+and interactive browser-based entertainment tools.
+
+The website must look like a premium international
+technology product.
+
+It must NOT look like a basic template, cheap website,
+unfinished project, or simple collection of emoji cards.
+
+Build the complete website with working features,
+functional tools, SEO, responsive design, multilingual
+support, accessibility, dark mode, legal pages,
+sitemap, robots.txt, and complete navigation.
+
+Do not build only a homepage.
+
+Every tool, category, button, search, filter, generator,
+copy function, theme toggle, language selector,
+navigation item, and page must be functional.
+
+==================================================
+1. BRANDING AND DESIGN
+==================================================
+
+Brand name:
+CopyTara
+
+Domain:
+copytara.pdftara.com
+
+Tagline:
+Copy. Create. Express.
+
+Brand description:
+Free online tools to copy emojis, symbols, stylish text,
+gaming names, aesthetic characters and create social bios.
+
+Design a unique brand identity.
+
+Logo:
+- Modern CopyTara wordmark
+- Creative copy/sparkle symbol
+- Premium minimal design
+- Custom brand icon
+- No copyrighted logos
+- Suitable for favicon, website, app and social media
+
+Design direction:
+
+- Premium SaaS aesthetic
+- Modern global technology website
+- Clean and professional
+- Light mode
+- Dark mode
+- Soft gradients
+- Beautiful typography
+- Large attractive hero banner
+- High-quality illustrations
+- Premium cards
+- Rounded corners
+- Smooth micro animations
+- Subtle hover effects
+- Modern icons
+- Consistent spacing
+- Accessible contrast
+- Fast-loading UI
+- Mobile-first
+- Responsive at all screen sizes
+- Tablet optimized
+- Desktop optimized
+
+Avoid:
+- Excessive gradients
+- Clutter
+- Too many colors
+- Tiny text
+- Cheap-looking UI
+- Excessive animations
+- Fake buttons
+- Empty sections
+- Horizontal scrolling
+- Generic template design
+
+Create a proper reusable design system with:
+- Colors
+- Typography
+- Spacing
+- Buttons
+- Cards
+- Inputs
+- Icons
+- Tool layouts
+- Breadcrumbs
+- Banners
+- Dropdowns
+- Dialogs
+- Toast notifications
+- Skeleton loaders
+- Empty states
+
+==================================================
+2. TECH STACK
+==================================================
+
+Use:
+
+- Next.js App Router
+- TypeScript
+- React
+- Tailwind CSS
+- Lucide React
+- Next.js metadata API
+- Local JSON datasets
+- LocalStorage
+- Browser Clipboard API
+- Client-side processing
+- Vercel deployment
+- Static generation wherever appropriate
+- SSR for SEO where appropriate
+
+No paid APIs.
+
+No mandatory API keys.
+
+No registration.
+
+No login.
+
+No database requirement for core functionality.
+
+All copy-paste tools must operate locally in the user's browser.
+
+Use modular reusable components.
+
+If an existing project is provided:
+- Inspect all files first.
+- Inspect package.json.
+- Inspect existing components.
+- Inspect existing routing.
+- Preserve working functionality.
+- Do not delete existing features unnecessarily.
+- Avoid rewriting the project blindly.
+- Make changes safely and report modified files.
+
+==================================================
+3. SITE STRUCTURE
+==================================================
+
+Create the following main routes.
+
+Homepage:
+/
+
+About:
+/about
+
+Contact:
+/contact
+
+Privacy Policy:
+/privacy-policy
+
+Terms of Use:
+/terms
+
+Disclaimer:
+/disclaimer
+
+Accessibility:
+/accessibility
+
+Favorites:
+/favorites
+
+Recently Used:
+/recently-used
+
+All Tools:
+/tools
+
+Search:
+/search
+
+Main tool routes:
+
+/heart-symbols
+/emojis
+/aesthetic-symbols
+/fancy-text
+/gaming-nicknames
+/kaomoji
+/invisible-text
+/arrows-signs
+/unicode-symbols
+/instagram-bio-maker
+/discord-name-generator
+/roblox-nickname-generator
+/car-speed-test
+
+Each route must have a complete working page.
+
+==================================================
+4. HEADER
+==================================================
+
+Create a high-quality sticky responsive header.
+
+Header includes:
+
+- CopyTara logo
+- Home
+- Emojis
+- Symbols dropdown
+- Fancy Text
+- Nicknames
+- Kaomoji
+- Invisible Text
+- Speed Test
+- All Tools
+- Search
+- Favorites
+- Language switcher
+- Dark/light theme switcher
+
+Desktop header:
+- Clean navigation
+- Dropdown menus
+- Active category highlighting
+- Search button
+- Theme button
+- Language selector
+- Sticky behavior
+- Smooth transitions
+
+Mobile header:
+- Logo
+- Search
+- Theme toggle
+- Hamburger menu
+- Accessible menu
+- Full category navigation
+- Easy touch controls
+- No overflow
+- Proper mobile spacing
+
+All navigation links must work.
+
+==================================================
+5. HERO BANNER
+==================================================
+
+Create a premium homepage hero banner.
+
+Main headline:
+
+"Copy. Create. Express."
+
+Supporting description:
+
+"Discover thousands of emojis, symbols, stylish text,
+gaming nicknames and creative tools. Copy instantly
+and express yourself everywhere."
+
+Hero must contain:
+
+- Large headline
+- Subtitle
+- Search box
+- Search icon
+- Search suggestions
+- Explore Tools CTA
+- Popular Tools CTA
+- Attractive visual illustration
+- Emoji visual elements
+- Symbols visual elements
+- Premium gradients
+- Modern background
+- Responsive layout
+
+Hero search should search all tools, symbols, emojis,
+nicknames, kaomoji and text generators.
+
+==================================================
+6. HOMEPAGE LAYOUT
+==================================================
+
+Homepage layout order:
+
+HEADER
+
+HERO BANNER
+
+GLOBAL SEARCH
+
+POPULAR TOOLS
+
+ALL TOOL CATEGORIES
+
+TRENDING EMOJIS
+
+POPULAR HEART SYMBOLS
+
+AESTHETIC SYMBOL COLLECTION
+
+FANCY TEXT GENERATOR PREVIEW
+
+GAMING NICKNAME GENERATOR PREVIEW
+
+KAOMOJI COLLECTION
+
+INVISIBLE TEXT TOOL PREVIEW
+
+INSTAGRAM BIO MAKER PREVIEW
+
+DISCORD NAME GENERATOR PREVIEW
+
+ROBLOX NICKNAME GENERATOR PREVIEW
+
+CAR SPEED TEST PREVIEW
+
+FAVORITES PREVIEW
+
+RECENTLY USED PREVIEW
+
+WHY USE COPYTARA?
+
+HOW COPYTARA WORKS
+
+FEATURES
+
+FREQUENTLY ASKED QUESTIONS
+
+RELATED TOOLS
+
+SEO INFORMATIONAL CONTENT
+
+FOOTER
+
+The homepage must have meaningful content.
+Do not create thin empty sections.
+
+==================================================
+7. CATEGORY 1 — HEART SYMBOLS
+==================================================
+
+Route:
+/heart-symbols
+
+Create a complete Heart Symbols website.
+
+Categories:
+
+- Red Hearts
+- Pink Hearts
+- White Hearts
+- Black Hearts
+- Blue Hearts
+- Purple Hearts
+- Green Hearts
+- Yellow Hearts
+- Broken Hearts
+- Sparkling Hearts
+- Cute Hearts
+- Love Symbols
+- Heart Decorations
+- Heart Combinations
+
+Features:
+
+- Search
+- Copy symbol
+- Copy combination
+- Favorites
+- Recently used
+- Category filtering
+- Grid/list options
+- Random heart
+- Heart combinations
+- Symbol meanings
+- Related heart symbols
+
+About section.
+
+How to use.
+
+Frequently asked questions.
+
+SEO content.
+
+==================================================
+8. CATEGORY 2 — EMOJIS
+==================================================
+
+Route:
+/emojis
+
+Build a complete Emoji Explorer.
+
+Emoji categories:
+
+- Smileys
+- People
+- Animals
+- Food
+- Drinks
+- Nature
+- Travel
+- Places
+- Activities
+- Sports
+- Objects
+- Technology
+- Symbols
+- Flags
+
+Features:
+
+- Emoji search
+- Emoji names
+- Keywords
+- Emoji meaning
+- Emoji copy
+- Emoji combinations
+- Favorites
+- Recently used
+- Random emoji
+- Category filter
+- Emoji picker
+- Trending emoji collection
+- Emoji information
+- Unicode information
+
+Use a local emoji dataset.
+
+Do not require an external emoji API.
+
+Create a searchable dataset with emoji,
+Unicode name, keywords, category and subcategory.
+
+==================================================
+9. CATEGORY 3 — AESTHETIC SYMBOLS
+==================================================
+
+Route:
+/aesthetic-symbols
+
+Collections:
+
+- Cute symbols
+- Aesthetic symbols
+- Minimal symbols
+- Flower symbols
+- Star symbols
+- Moon symbols
+- Butterfly symbols
+- Decorative symbols
+- Divider symbols
+- Vintage symbols
+- Beauty symbols
+- Sparkle symbols
+- Text decorations
+
+Features:
+
+- Search
+- Category filters
+- Copy
+- Favorites
+- Recently used
+- Symbol combinations
+- Random symbols
+- Collections
+- One-click copy
+
+==================================================
+10. CATEGORY 4 — FANCY TEXT GENERATOR
+==================================================
+
+Route:
+/fancy-text
+
+Create a complete functional fancy text generator.
+
+Input text.
+
+Generate:
+
+- Bold
+- Italic
+- Bold italic
+- Script
+- Cursive
+- Fraktur
+- Double struck
+- Sans serif
+- Sans serif bold
+- Monospace
+- Small caps
+- Superscript
+- Subscript
+- Circled text
+- Negative circled text
+- Square text
+- Bubble text
+- Underlined
+- Strikethrough
+- Reverse text
+- Upside-down text
+- Glitch text
+- Aesthetic text
+- Stylish text
+- Gaming text
+
+Features:
+
+- Live transformation
+- Copy individual result
+- Copy all
+- Input counter
+- Clear
+- Favorite styles
+- Share
+- Download text
+- Mobile responsive
+- Generate multiple styles simultaneously
+
+Use actual Unicode transformations where appropriate.
+
+Do not falsely claim all transformations support every
+language or character.
+
+Explain compatibility limitations.
+
+==================================================
+11. CATEGORY 5 — GAMING NICKNAME GENERATOR
+==================================================
+
+Route:
+/gaming-nicknames
+
+Gaming categories:
+
+- Free Fire
+- PUBG
+- BGMI
+- Roblox
+- Minecraft
+- Fortnite
+- Valorant
+- General Gaming
+
+Nickname styles:
+
+- Cool
+- Pro
+- Cute
+- Funny
+- Dark
+- Minimal
+- Stylish
+- Anime inspired
+- Competitive
+- Short names
+- Long names
+
+Features:
+
+- Generate
+- Regenerate
+- Copy
+- Favorite
+- Name length selector
+- Prefix selector
+- Suffix selector
+- Symbol options
+- Style options
+- Random generation
+- Name history
+
+Do not claim generated names are available in games.
+
+==================================================
+12. CATEGORY 6 — KAOMOJI
+==================================================
+
+Route:
+/kaomoji
+
+Collections:
+
+- Happy
+- Sad
+- Cute
+- Love
+- Angry
+- Crying
+- Surprised
+- Sleepy
+- Funny
+- Animals
+- Hug
+- Dance
+- Shrug
+- Excited
+- Confused
+
+Features:
+
+- Search
+- Categories
+- Copy
+- Favorites
+- Recently used
+- Random kaomoji
+- Kaomoji combinations
+- Kaomoji collections
+
+==================================================
+13. CATEGORY 7 — INVISIBLE TEXT
+==================================================
+
+Route:
+/invisible-text
+
+Features:
+
+- Invisible Unicode text generator
+- Blank text generator
+- Copy invisible characters
+- Character counter
+- Word counter
+- Multiple Unicode options
+- Generate invisible text
+- Clear
+- Copy
+- Favorites
+
+Content guides:
+
+- How invisible text works
+- Invisible text for Discord
+- Invisible text for Instagram
+- Invisible text for WhatsApp
+- Invisible text troubleshooting
+
+Explain that platform support and rules can change.
+
+Do not promote bypassing platform restrictions,
+spam filters or moderation systems.
+
+==================================================
+14. CATEGORY 8 — ARROWS & SIGNS
+==================================================
+
+Route:
+/arrows-signs
+
+Collections:
+
+- Right arrows
+- Left arrows
+- Up arrows
+- Down arrows
+- Double arrows
+- Curved arrows
+- Decorative arrows
+- Check marks
+- Cross marks
+- Mathematical signs
+- Warning symbols
+- Direction symbols
+- Pointer symbols
+- Triangle symbols
+
+Features:
+
+- Search
+- Category filter
+- Copy
+- Favorites
+- Recently used
+- Combinations
+
+==================================================
+15. CATEGORY 9 — UNICODE SYMBOLS
+==================================================
+
+Route:
+/unicode-symbols
+
+Unicode collections:
+
+- Mathematical symbols
+- Currency symbols
+- Technical symbols
+- Religious symbols
+- Zodiac symbols
+- Weather symbols
+- Chess symbols
+- Music symbols
+- Geometric symbols
+- Miscellaneous symbols
+
+Features:
+
+- Search Unicode
+- Character name
+- Unicode code point
+- HTML entity
+- Character details
+- Copy
+- Favorites
+- Category filtering
+- Recently used
+- Related symbols
+
+Explain that rendering depends on device and font support.
+
+==================================================
+16. CATEGORY 10 — INSTAGRAM BIO MAKER
+==================================================
+
+Route:
+/instagram-bio-maker
+
+Create a functional Instagram Bio Maker.
+
+Templates:
+
+- Personal
+- Creator
+- Business
+- Travel
+- Gaming
+- Photography
+- Fitness
+- Minimal
+- Cute
+- Stylish
+- Professional
+- Funny
+- Motivational
+
+Features:
+
+- Bio templates
+- Editable text
+- Emoji picker
+- Symbol picker
+- Fancy text
+- Divider generator
+- Line formatting
+- Preview
+- Character counter
+- Copy bio
+- Clear
+- Generate new bio
+- Favorites
+- Save locally
+
+==================================================
+17. CATEGORY 11 — DISCORD NAME GENERATOR
+==================================================
+
+Route:
+/discord-name-generator
+
+Features:
+
+- Stylish names
+- Gaming names
+- Cute names
+- Dark names
+- Funny names
+- Minimal names
+- Unicode styles
+- Symbol combinations
+- Random names
+- Copy
+- Favorites
+- Regenerate
+
+Guides:
+
+- Discord username
+- Discord display name
+- Naming ideas
+- Compatibility tips
+
+Do not guarantee name availability.
+
+==================================================
+18. CATEGORY 12 — ROBLOX NICKNAME GENERATOR
+==================================================
+
+Route:
+/roblox-nickname-generator
+
+Features:
+
+- Roblox nickname ideas
+- Cute names
+- Gaming names
+- Funny names
+- Aesthetic names
+- Cool names
+- Short names
+- Random names
+- Copy
+- Favorites
+- Regenerate
+
+Guides:
+
+- Roblox display names
+- Name customization
+- Platform rules
+- Character limitations
+
+Do not guarantee name availability or acceptance.
+
+==================================================
+19. EXTRA TOOL — CAR SPEED TEST
+==================================================
+
+Route:
+/car-speed-test
+
+Build a premium browser-based virtual car speed simulator.
+
+This is an entertainment simulation only.
+
+It does not measure actual vehicle speed.
+It does not use GPS.
+It does not use real car telemetry.
+
+SAFETY DISCLAIMER:
+
+"Virtual speed simulator for entertainment only.
+This tool does not measure your real vehicle speed.
+Never use or interact with this simulator while driving.
+Do not test vehicle speed on public roads."
+
+Design:
+
+- Premium digital dashboard
+- Speedometer
+- Animated needle
+- Digital speed display
+- KM/H
+- MPH
+- Virtual car acceleration
+- Virtual braking
+- Dashboard animations
+- Responsive controls
+- Premium dark dashboard appearance
+- Mobile responsive
+- Accessible controls
+
+Features:
+
+- Start simulator
+- Stop simulator
+- Reset
+- Acceleration simulation
+- Brake simulation
+- Speed selection
+- KM/H and MPH switch
+- 0–60 virtual challenge
+- 0–100 virtual challenge
+- Reaction time challenge
+- Virtual performance score
+- Best score saved locally
+- Challenge history
+- Optional sound
+- Mute/unmute
+- Keyboard controls
+- Touch controls
+
+Use safe browser animation techniques.
+
+No external API.
+
+No real-world vehicle measurement.
+
+Never encourage racing or dangerous driving.
+
+Add sections:
+
+About the Virtual Car Speed Test
+
+How to Use
+
+How the Simulator Works
+
+KM/H vs MPH
+
+Safety Notice
+
+FAQs
+
+Related Tools
+
+==================================================
+20. SITE-WIDE SEARCH
+==================================================
+
+Create a complete search engine for the website.
+
+Search:
+
+- Emojis
+- Emoji names
+- Keywords
+- Symbols
+- Heart symbols
+- Unicode characters
+- Kaomoji
+- Fancy text styles
+- Tools
+- Categories
+- Nicknames
+
+Features:
+
+- Instant search
+- Search suggestions
+- Keyboard navigation
+- Arrow keys
+- Enter
+- Escape
+- Recent searches
+- Clear search
+- Mobile search
+- Search results page
+- Search result highlighting
+- Empty state
+
+Search should work locally without external API.
+
+==================================================
+21. FAVORITES AND RECENT HISTORY
+==================================================
+
+Implement:
+
+Favorites.
+
+Recently used.
+
+Recently copied.
+
+Recently generated.
+
+Store locally using LocalStorage.
+
+Features:
+
+- Add favorite
+- Remove favorite
+- Favorite page
+- Recent items
+- Clear history
+- Clear favorites
+- Persist across browser sessions
+
+Do not send user history to servers.
+
+==================================================
+22. FIVE LANGUAGES
+==================================================
+
+Support:
+
+1. English
+2. Hindi
+3. Spanish
+4. Portuguese
+5. Indonesian
+
+Routes:
+
+/en
+/hi
+/es
+/pt
+/id
+
+All tools and categories must support language routes.
+
+Examples:
+
+/en/emojis
+/hi/emojis
+/es/emojis
+/pt/emojis
+/id/emojis
+
+Implement:
+
+- Language selector
+- Localized navigation
+- Localized homepage
+- Localized category pages
+- Localized tool descriptions
+- Localized About
+- Localized FAQs
+- Localized Contact
+- Localized Privacy Policy
+- Localized Terms
+- Localized metadata
+- hreflang tags
+- x-default
+- Canonical URLs
+
+English is the primary language.
+
+Use natural human-readable translations.
+
+Do not generate spammy machine-translated SEO pages.
+
+==================================================
+23. TOOL PAGE TEMPLATE
+==================================================
+
+Every tool page must contain:
+
+1. Breadcrumbs
+2. H1 title
+3. Short description
+4. Main interactive tool
+5. Search/filter controls
+6. Tool controls
+7. Results
+8. Copy functionality
+9. Favorites
+10. Recently used
+11. About this tool
+12. How to use
+13. Features
+14. Benefits
+15. Helpful information
+16. FAQ
+17. Related tools
+18. Internal links
+19. SEO content
+20. Footer
+
+All content must be useful and unique.
+
+Avoid duplicated SEO text across every tool page.
+
+==================================================
+24. ABOUT PAGE
+==================================================
+
+Route:
+/about
+
+Create a professional About CopyTara page.
+
+Content:
+
+What is CopyTara?
+
+CopyTara is a free creative online platform providing
+emoji, symbols, Unicode, fancy text, nickname,
+social bio and browser-based creative tools.
+
+Mission:
+
+Help people express themselves digitally through
+simple, accessible and useful creative tools.
+
+Explain:
+
+- Free tools
+- No registration
+- Browser-based functionality
+- Privacy-conscious processing
+- Creative expression
+- Global accessibility
+- Supported languages
+- Copy-paste functionality
+- Mobile-friendly experience
+
+Include:
+
+- Mission
+- Vision
+- Our tools
+- Why CopyTara
+- Privacy philosophy
+- Accessibility
+- Future development
+- Contact link
+
+Do not invent team members, awards, statistics,
+customers, partnerships or testimonials.
+
+==================================================
+25. CONTACT PAGE
+==================================================
+
+Route:
+/contact
+
+Create a professional Contact page.
+
+Include:
+
+- Contact form
+- Name
+- Email
+- Subject
+- Message
+- Validation
+- Clear error messages
+- Success state
+
+If no backend exists, create a clearly documented
+frontend-only contact experience and do not pretend
+messages have been sent.
+
+Provide a contact email configuration placeholder
+that the owner can replace.
+
+Add:
+
+- Feedback
+- Bug reports
+- Feature requests
+- Business inquiries
+- Privacy inquiries
+
+==================================================
+26. PRIVACY POLICY
+==================================================
+
+Route:
+/privacy-policy
+
+Create a complete editable privacy policy.
+
+Cover:
+
+- Information collected
+- Technical information
+- Cookies
+- Analytics
+- Advertising
+- Google AdSense
+- LocalStorage
+- Favorites
+- Recently used
+- Browser processing
+- Third-party services
+- Data retention
+- User rights
+- Contact information
+
+Do not falsely claim the website has no data collection
+if analytics or advertising are enabled.
+
+Use editable owner contact placeholders.
+
+==================================================
+27. TERMS OF USE
+==================================================
+
+Route:
+/terms
+
+Include:
+
+- Acceptable use
+- User responsibilities
+- Intellectual property
+- Tool limitations
+- Availability
+- Third-party services
+- Generated content
+- No guarantees
+- Limitation of liability
+- Changes
+- Contact
+
+==================================================
+28. DISCLAIMER
+==================================================
+
+Route:
+/disclaimer
+
+Explain:
+
+- Tools are provided as-is
+- Unicode compatibility varies
+- Game names availability is not guaranteed
+- Platform compatibility may change
+- Car Speed Test is only a simulation
+- No real vehicle speed measurement
+- No driving use
+- No affiliation with Instagram, Discord, Roblox,
+  Free Fire, PUBG, BGMI or other third-party brands
+  unless explicitly authorized
+
+==================================================
+29. ACCESSIBILITY PAGE
+==================================================
+
+Route:
+/accessibility
+
+Include:
+
+- Keyboard accessibility
+- Screen reader support
+- Contrast
+- Text resizing
+- Reduced motion
+- Accessible controls
+- Feedback contact
+
+Make the website accessible throughout.
+
+==================================================
+30. SEO — CRITICAL
+==================================================
+
+Implement complete technical SEO.
+
+Next.js metadata:
+
+- Unique title
+- Unique meta description
+- Canonical URL
+- Open Graph
+- Twitter metadata
+- Proper robots directives
+- Favicon
+- Theme color
+- Language metadata
+
+Titles and descriptions must be unique for every page.
+
+Create keyword research-friendly content
+without keyword stuffing.
+
+Homepage SEO:
+
+Title:
+CopyTara – Free Emojis, Symbols & Fancy Text Tools
+
+Meta description:
+Copy free emojis, heart symbols, aesthetic symbols,
+fancy text, kaomoji and gaming nicknames. Create
+stylish bios and names instantly with CopyTara.
+
+Category SEO examples:
+
+Heart Symbols:
+Free Heart Symbols Copy and Paste – CopyTara
+
+Emojis:
+Emoji Copy and Paste – Search and Copy Emojis
+
+Aesthetic Symbols:
+Aesthetic Symbols Copy and Paste – CopyTara
+
+Fancy Text:
+Fancy Text Generator – Stylish Unicode Fonts
+
+Gaming Nicknames:
+Gaming Nickname Generator – Stylish Game Names
+
+Kaomoji:
+Kaomoji Copy and Paste – Cute Japanese Emoticons
+
+Invisible Text:
+Invisible Text Generator – Copy Blank Unicode Text
+
+Arrows & Signs:
+Arrows and Symbols Copy and Paste
+
+Unicode Symbols:
+Unicode Symbols Explorer and Copy Tool
+
+Instagram Bio Maker:
+Instagram Bio Maker – Stylish Bio Generator
+
+Discord Name Generator:
+Discord Name Generator – Stylish Username Ideas
+
+Roblox Nickname Generator:
+Roblox Nickname Generator – Display Name Ideas
+
+Car Speed Test:
+Virtual Car Speed Test – Speedometer Simulator
+
+Use proper keyword research before finalizing
+target keywords.
+
+Do not keyword stuff titles.
+
+==================================================
+31. SEO CONTENT
+==================================================
+
+Every important tool page must contain useful content.
+
+Include:
+
+- What the tool does
+- Why people use it
+- How it works
+- How to use it
+- Important limitations
+- Examples
+- FAQs
+- Related tools
+
+Create genuinely unique content for each tool.
+
+Avoid thin content.
+
+Avoid copying competitor websites.
+
+Do not generate hundreds of empty pages.
+
+Do not publish search pages containing no useful content.
+
+==================================================
+32. STRUCTURED DATA
+==================================================
+
+Use valid JSON-LD where appropriate.
+
+Implement:
+
+- WebSite
+- Organization
+- WebPage
+- BreadcrumbList
+- SoftwareApplication where appropriate
+- FAQPage only when eligible and content is visibly
+  present on the page
+
+Use accurate information.
+
+Do not invent ratings, reviews, price statistics,
+awards or testimonials.
+
+Validate structured data.
+
+==================================================
+33. SITEMAP
+==================================================
+
+Implement:
+
+/sitemap.xml
+
+Include all canonical indexable pages.
+
+Include:
+
+- Homepage
+- About
+- Contact
+- Privacy
+- Terms
+- Disclaimer
+- Accessibility
+- All category pages
+- All tool pages
+- Supported language versions
+
+Do not include:
+
+- Internal search results
+- Duplicate URLs
+- Query parameters
+- Non-canonical URLs
+- Empty pages
+- Private pages
+
+Implement language alternates/hreflang where appropriate.
+
+==================================================
+34. ROBOTS.TXT
+==================================================
+
+Implement:
+
+/robots.txt
+
+Allow public pages.
+
+Disallow unnecessary internal routes.
+
+Include sitemap URL:
+
+https://copytara.pdftara.com/sitemap.xml
+
+Do not block important CSS, JavaScript or rendering
+resources required by Google.
+
+==================================================
+35. GOOGLE ADSENSE READINESS
+==================================================
+
+Design the website to be AdSense-friendly.
+
+Do not guarantee approval.
+
+Ensure:
+
+- Original useful content
+- Functional tools
+- Clear navigation
+- About page
+- Contact page
+- Privacy Policy
+- Terms of Use
+- Disclaimer
+- No misleading buttons
+- No fake downloads
+- No deceptive ads
+- No accidental-click layouts
+- No ad placement beside copy buttons
+- No ads covering tools
+- No intrusive popups
+- No fake testimonials
+- No thin pages
+- No copied content
+
+Create reusable ad placement components.
+
+Possible ad locations:
+
+- Homepage below hero/search
+- Between content sections
+- Category pages after useful content
+- Tool pages below the main tool
+- Long informational content
+
+Never place ads:
+
+- Inside symbol grids where users click to copy
+- Beside primary copy buttons
+- Over interactive tools
+- In a way that causes accidental clicks
+- In intrusive mobile layouts
+
+Use placeholder ad components until the owner
+configures the AdSense publisher ID.
+
+Create a configuration setting for ad enable/disable.
+
+==================================================
+36. PERFORMANCE
+==================================================
+
+Optimize:
+
+- Core Web Vitals
+- LCP
+- CLS
+- INP
+- Image optimization
+- Font loading
+- JavaScript
+- Bundle size
+- Lazy loading
+- Static generation
+- Caching
+
+Avoid unnecessary third-party scripts.
+
+Use responsive images.
+
+Avoid huge emoji datasets in initial bundles.
+Load category data when needed.
+
+==================================================
+37. ACCESSIBILITY
+==================================================
+
+Implement:
+
+- Semantic HTML
+- Keyboard navigation
+- Focus states
+- Screen reader labels
+- ARIA only where needed
+- Accessible dialogs
+- Accessible dropdowns
+- Accessible search
+- Keyboard-friendly copy buttons
+- Reduced motion support
+- High contrast
+- Minimum touch target sizes
+
+Keyboard shortcuts:
+
+- Ctrl/Cmd + K: Global search
+- Escape: Close modal/search
+- Arrow keys: Search navigation
+- Enter: Select result
+
+Avoid shortcuts that interfere with browser behavior.
+
+==================================================
+38. DARK MODE
+==================================================
+
+Implement full dark mode.
+
+Features:
+
+- Light
+- Dark
+- System preference
+
+Persist preference in LocalStorage.
+
+Avoid flashing the wrong theme on page load.
+
+All components must be tested in dark mode.
+
+==================================================
+39. FOOTER
+==================================================
+
+Create a premium multi-column footer.
+
+Column 1:
+CopyTara logo and description.
+
+Column 2:
+Popular Tools
+
+- Emojis
+- Heart Symbols
+- Fancy Text
+- Aesthetic Symbols
+- Kaomoji
+
+Column 3:
+Generators
+
+- Gaming Nicknames
+- Instagram Bio Maker
+- Discord Name Generator
+- Roblox Nickname Generator
+
+Column 4:
+Explore
+
+- Unicode Symbols
+- Arrows & Signs
+- Invisible Text
+- Car Speed Test
+- All Tools
+
+Column 5:
+Company
+
+- About
+- Contact
+- Accessibility
+
+Column 6:
+Legal
+
+- Privacy Policy
+- Terms
+- Disclaimer
+
+Footer bottom:
+
+- Copyright
+- Language selector
+- Theme selector
+- Contact
+- Parent brand link to PDFTara
+- Sitemap link
+
+Do not add fake social media links.
+
+==================================================
+40. SECURITY AND PRIVACY
+==================================================
+
+Implement:
+
+- Secure handling of user input
+- No dangerous HTML injection
+- No eval
+- No unsafe HTML rendering
+- Safe clipboard handling
+- Input validation
+- No unnecessary data collection
+- No unnecessary API requests
+- Local processing
+- Safe LocalStorage
+- Clear privacy disclosures
+
+==================================================
+41. FUNCTIONAL REQUIREMENTS
+==================================================
+
+All tools must work.
+
+Copy buttons must work.
+
+Search must work.
+
+Favorites must work.
+
+Recently used must work.
+
+Generators must generate actual results.
+
+Filters must work.
+
+Language switching must work.
+
+Dark mode must work.
+
+Mobile navigation must work.
+
+Tool pages must be complete.
+
+No fake functionality.
+
+No broken navigation.
+
+No empty placeholder pages.
+
+==================================================
+42. TESTING
+==================================================
+
+Test:
+
+- Desktop
+- Tablet
+- Mobile
+- Light mode
+- Dark mode
+- Search
+- Copy buttons
+- Favorites
+- Recently used
+- Language switching
+- Keyboard navigation
+- Forms
+- Tool functionality
+- SEO metadata
+- Canonical URLs
+- Sitemap
+- Robots.txt
+- Internal links
+- No 404 pages
+- No horizontal overflow
+- No console errors
+- Performance
+
+==================================================
+43. FINAL DELIVERABLE
+==================================================
+
+Deliver a complete production-ready CopyTara website.
+
+Provide:
+
+- Complete source code
+- Reusable components
+- Working tools
+- All category pages
+- Homepage
+- About page
+- Contact page
+- Privacy Policy
+- Terms
+- Disclaimer
+- Accessibility page
+- Dark mode
+- Five languages
+- SEO
+- Sitemap
+- Robots.txt
+- Structured data
+- Responsive header
+- Responsive footer
+- Functional search
+- Favorites
+- Recently used
+- Car Speed Simulator
+- AdSense-ready layout
+- Vercel deployment compatibility
+
+Do not stop after building the homepage.
+
+Finish all routes and all functional tools.
+
+Before completion, run build and fix errors.
+
+Ensure the website looks like a premium global
+creative utility platform.
+
+Brand:
+
+COPYTARA
+
+COPY. CREATE. EXPRESS.

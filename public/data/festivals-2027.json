@@ -1,0 +1,518 @@
+{
+  "year": 2027,
+  "magh_mela_2027": {
+    "event_name": "Prayagraj Magh Mela 2027",
+    "event_name_hi": "प्रयागराज माघ मेला 2027",
+    "location": "Triveni Sangam, Prayagraj",
+    "start_date": "2027-01-15",
+    "end_date": "2027-03-06",
+    "snan_dates": [
+      {
+        "id": "makar-sankranti-snan",
+        "title_en": "Makar Sankranti Snan",
+        "title_hi": "मकर संक्रांति स्नान",
+        "date": "2027-01-15",
+        "day_en": "Friday",
+        "day_hi": "शुक्रवार",
+        "is_major_snan": true
+      },
+      {
+        "id": "paush-purnima-snan",
+        "title_en": "Paush Purnima Snan",
+        "title_hi": "पौष पूर्णिमा स्नान",
+        "date": "2027-01-22",
+        "day_en": "Friday",
+        "day_hi": "शुक्रवार",
+        "is_major_snan": true
+      },
+      {
+        "id": "mauni-amavasya-snan",
+        "title_en": "Mauni Amavasya Snan",
+        "title_hi": "मौनी अमावस्या स्नान",
+        "date": "2027-02-06",
+        "day_en": "Saturday",
+        "day_hi": "शनिवार",
+        "is_major_snan": true
+      },
+      {
+        "id": "basant-panchami-snan",
+        "title_en": "Basant Panchami Snan",
+        "title_hi": "वसंत पंचमी स्नान",
+        "date": "2027-02-11",
+        "day_en": "Thursday",
+        "day_hi": "गुरुवार",
+        "is_major_snan": true
+      },
+      {
+        "id": "maghi-purnima-snan",
+        "title_en": "Maghi Purnima Snan",
+        "title_hi": "माघ पूर्णिमा स्नान",
+        "date": "2027-02-20",
+        "day_en": "Saturday",
+        "day_hi": "शनिवार",
+        "is_major_snan": true
+      },
+      {
+        "id": "maha-shivratri-snan",
+        "title_en": "Maha Shivratri Snan",
+        "title_hi": "महाशिवरात्रि स्नान",
+        "date": "2027-03-06",
+        "day_en": "Saturday",
+        "day_hi": "शनिवार",
+        "is_major_snan": true
+      }
+    ]
+  },
+  "festival_dates": [
+    {
+      "id": "new-year",
+      "card_slug": "new-year-2027",
+      "title_en": "New Year",
+      "title_hi": "नववर्ष",
+      "date": "2027-01-01",
+      "region": "Global"
+    },
+    {
+      "id": "birthday",
+      "card_slug": "birthday",
+      "title_en": "Birthday",
+      "title_hi": "जन्मदिन",
+      "date": null,
+      "region": "Global",
+      "date_note": "User-specific; no fixed date"
+    },
+    {
+      "id": "love",
+      "card_slug": "love-romantic",
+      "title_en": "Love",
+      "title_hi": "प्यार",
+      "date": null,
+      "region": "Global",
+      "date_note": "Generic occasion; no fixed date"
+    },
+    {
+      "id": "anniversary",
+      "card_slug": "anniversary",
+      "title_en": "Anniversary",
+      "title_hi": "सालगिरह",
+      "date": null,
+      "region": "Global",
+      "date_note": "User-specific; no fixed date"
+    },
+    {
+      "id": "diwali",
+      "card_slug": "diwali",
+      "title_en": "Diwali",
+      "title_hi": "दीवाली",
+      "date": "2027-10-29",
+      "region": "India"
+    },
+    {
+      "id": "holi",
+      "card_slug": "holi",
+      "title_en": "Holi",
+      "title_hi": "होली",
+      "date": "2027-03-22",
+      "region": "India; regional calendars may vary"
+    },
+    {
+      "id": "eid-al-fitr",
+      "card_slug": "eid",
+      "title_en": "Eid al-Fitr",
+      "title_hi": "ईद-उल-फितर",
+      "date": "2027-03-10",
+      "region": "Global Muslim communities",
+      "date_status": "Expected; subject to moon sighting"
+    },
+    {
+      "id": "christmas",
+      "card_slug": "christmas",
+      "title_en": "Christmas",
+      "title_hi": "क्रिसमस",
+      "date": "2027-12-25",
+      "region": "Global"
+    },
+    {
+      "id": "friends",
+      "card_slug": "friendship",
+      "title_en": "Friends",
+      "title_hi": "दोस्ती",
+      "date": null,
+      "region": "Global",
+      "date_note": "Generic greeting category; no single fixed date"
+    },
+    {
+      "id": "mothers-day",
+      "card_slug": "mothers-day",
+      "title_en": "Mother's Day",
+      "title_hi": "मदर्स डे",
+      "date": "2027-05-09",
+      "region": "US; second Sunday in May"
+    },
+    {
+      "id": "fathers-day",
+      "card_slug": "fathers-day",
+      "title_en": "Father's Day",
+      "title_hi": "फादर्स डे",
+      "date": "2027-06-20",
+      "region": "US; third Sunday in June"
+    },
+    {
+      "id": "congrats",
+      "card_slug": "congratulations",
+      "title_en": "Congrats",
+      "title_hi": "बधाई",
+      "date": null,
+      "region": "Global",
+      "date_note": "Occasion-based; no fixed date"
+    },
+    {
+      "id": "thank-you",
+      "card_slug": "thank-you",
+      "title_en": "Thank You",
+      "title_hi": "धन्यवाद",
+      "date": null,
+      "region": "Global",
+      "date_note": "Occasion-based; no fixed date"
+    },
+    {
+      "id": "sorry",
+      "card_slug": "sorry",
+      "title_en": "Sorry",
+      "title_hi": "माफ़ी",
+      "date": null,
+      "region": "Global",
+      "date_note": "Occasion-based; no fixed date"
+    },
+    {
+      "id": "get-well",
+      "card_slug": "get-well-soon",
+      "title_en": "Get Well",
+      "title_hi": "शीघ्र स्वस्थ हों",
+      "date": null,
+      "region": "Global",
+      "date_note": "Occasion-based; no fixed date"
+    },
+    {
+      "id": "morning",
+      "card_slug": null,
+      "title_en": "Good Morning",
+      "title_hi": "सुप्रभात",
+      "date": null,
+      "region": "Global",
+      "date_note": "Daily greeting; no fixed annual date"
+    },
+    {
+      "id": "night",
+      "card_slug": null,
+      "title_en": "Good Night",
+      "title_hi": "शुभ रात्रि",
+      "date": null,
+      "region": "Global",
+      "date_note": "Daily greeting; no fixed annual date"
+    },
+    {
+      "id": "black-friday",
+      "card_slug": null,
+      "title_en": "Black Friday",
+      "title_hi": "ब्लैक फ्राइडे",
+      "date": "2027-11-26",
+      "region": "US and global retail"
+    },
+    {
+      "id": "thanksgiving",
+      "card_slug": "thanksgiving",
+      "title_en": "Thanksgiving",
+      "title_hi": "थैंक्सगिविंग",
+      "date": "2027-11-25",
+      "region": "United States"
+    },
+    {
+      "id": "halloween",
+      "card_slug": "halloween",
+      "title_en": "Halloween",
+      "title_hi": "हैलोवीन",
+      "date": "2027-10-31",
+      "region": "Global; especially US"
+    },
+    {
+      "id": "fourth-of-july",
+      "card_slug": "fourth-of-july",
+      "title_en": "4th of July",
+      "title_hi": "अमेरिकी स्वतंत्रता दिवस",
+      "date": "2027-07-04",
+      "region": "United States"
+    },
+    {
+      "id": "valentines-day",
+      "card_slug": "valentines-day",
+      "title_en": "Valentine's Day",
+      "title_hi": "वैलेंटाइन डे",
+      "date": "2027-02-14",
+      "region": "Global"
+    },
+    {
+      "id": "easter",
+      "card_slug": "easter",
+      "title_en": "Easter",
+      "title_hi": "ईस्टर",
+      "date": "2027-03-28",
+      "region": "Western Christian calendar"
+    },
+    {
+      "id": "hanukkah",
+      "card_slug": "hanukkah",
+      "title_en": "Hanukkah",
+      "title_hi": "हनुक्का",
+      "start_date": "2027-12-24",
+      "end_date": "2028-01-01",
+      "date_note": "Begins at sunset on Dec 24, 2027",
+      "region": "Jewish communities"
+    },
+    {
+      "id": "lunar-new-year",
+      "card_slug": "lunar-new-year",
+      "title_en": "Lunar New Year",
+      "title_hi": "चंद्र नववर्ष",
+      "date": "2027-02-06",
+      "region": "East Asia & Global"
+    },
+    {
+      "id": "graduation",
+      "card_slug": "graduation",
+      "title_en": "Graduation Day",
+      "title_hi": "दीक्षांत व ग्रेजुएशन",
+      "date": null,
+      "region": "Global",
+      "date_note": "Seasonal academic ceremonies (May–June 2027)"
+    },
+    {
+      "id": "republic-day",
+      "card_slug": "republic-day",
+      "title_en": "Republic Day (26 Jan)",
+      "title_hi": "गणतंत्र दिवस (26 जनवरी)",
+      "date": "2027-01-26",
+      "region": "India"
+    },
+    {
+      "id": "independence-day",
+      "card_slug": "independence-day",
+      "title_en": "Independence Day (15 Aug)",
+      "title_hi": "स्वतंत्रता दिवस (15 अगस्त)",
+      "date": "2027-08-15",
+      "region": "India"
+    },
+    {
+      "id": "raksha-bandhan",
+      "card_slug": "raksha-bandhan",
+      "title_en": "Raksha Bandhan (Rakhi)",
+      "title_hi": "रक्षाबंधन",
+      "date": "2027-08-17",
+      "region": "India"
+    },
+    {
+      "id": "janmashtami",
+      "card_slug": "janmashtami",
+      "title_en": "Krishna Janmashtami",
+      "title_hi": "श्री कृष्ण जन्माष्टमी",
+      "date": "2027-08-25",
+      "region": "India & Global Hindu communities"
+    },
+    {
+      "id": "ganesh-chaturthi",
+      "card_slug": "ganesh-chaturthi",
+      "title_en": "Ganesh Chaturthi",
+      "title_hi": "गणेश चतुर्थी",
+      "date": "2027-09-04",
+      "region": "India"
+    },
+    {
+      "id": "navratri",
+      "card_slug": "navratri",
+      "title_en": "Sharad Navratri",
+      "title_hi": "शारदीय नवरात्रि",
+      "start_date": "2027-09-30",
+      "end_date": "2027-10-08",
+      "region": "India"
+    },
+    {
+      "id": "dussehra",
+      "card_slug": "dussehra",
+      "title_en": "Dussehra (Vijayadashami)",
+      "title_hi": "दशहरा (विजयादशमी)",
+      "date": "2027-10-09",
+      "region": "India"
+    },
+    {
+      "id": "karva-chauth",
+      "card_slug": "karva-chauth",
+      "title_en": "Karva Chauth",
+      "title_hi": "करवा चौथ",
+      "date": "2027-10-18",
+      "region": "India"
+    },
+    {
+      "id": "dhanteras",
+      "card_slug": "dhanteras",
+      "title_en": "Dhanteras",
+      "title_hi": "धनतेरस",
+      "date": "2027-10-27",
+      "region": "India"
+    },
+    {
+      "id": "ram-navami",
+      "card_slug": "ram-navami",
+      "title_en": "Ram Navami",
+      "title_hi": "राम नवमी",
+      "date": "2027-04-15",
+      "region": "India"
+    },
+    {
+      "id": "maha-shivratri",
+      "card_slug": "maha-shivratri",
+      "title_en": "Maha Shivratri",
+      "title_hi": "महाशिवरात्रि",
+      "date": "2027-03-06",
+      "region": "India"
+    },
+    {
+      "id": "chhath-puja",
+      "card_slug": "chhath-puja",
+      "title_en": "Chhath Puja",
+      "title_hi": "छठ पूजा",
+      "date": "2027-11-04",
+      "region": "India (Bihar, UP, Jharkhand & Global)",
+      "date_note": "Sandhya Arghya on Nov 4, 2027"
+    },
+    {
+      "id": "makar-sankranti",
+      "card_slug": "makar-sankranti",
+      "title_en": "Makar Sankranti",
+      "title_hi": "मकर संक्रांति",
+      "date": "2027-01-15",
+      "region": "India"
+    },
+    {
+      "id": "lohri",
+      "card_slug": "lohri",
+      "title_en": "Lohri",
+      "title_hi": "लोहड़ी",
+      "date": "2027-01-13",
+      "region": "North India (Punjab, Haryana, Delhi)"
+    },
+    {
+      "id": "sakat-chauth",
+      "card_slug": "sakat-chauth",
+      "title_en": "Sakat Chauth",
+      "title_hi": "सकट चौथ",
+      "date": "2027-01-25",
+      "region": "India"
+    },
+    {
+      "id": "pongal",
+      "card_slug": "pongal",
+      "title_en": "Pongal",
+      "title_hi": "पोंगल",
+      "date": "2027-01-15",
+      "region": "South India (Tamil Nadu)"
+    },
+    {
+      "id": "nag-panchami",
+      "card_slug": "nag-panchami",
+      "title_en": "Nag Panchami",
+      "title_hi": "नाग पंचमी",
+      "date": "2027-08-07",
+      "region": "India"
+    },
+    {
+      "id": "kanwar-yatra",
+      "card_slug": "kanwar-yatra",
+      "title_en": "Shravan Kanwar Yatra",
+      "title_hi": "श्रावण कांवड़ यात्रा",
+      "start_date": "2027-07-19",
+      "end_date": "2027-08-17",
+      "region": "Haridwar, Rishikesh, Deoghar & North India",
+      "date_note": "Sacred Shravan Maas pilgrimage"
+    },
+    {
+      "id": "st-patricks-day",
+      "card_slug": "st-patricks-day",
+      "title_en": "St. Patrick's Day",
+      "title_hi": "सेंट पैट्रिक डे",
+      "date": "2027-03-17",
+      "region": "Ireland, US, UK & Global"
+    },
+    {
+      "id": "womens-day",
+      "card_slug": "womens-day",
+      "title_en": "International Women's Day",
+      "title_hi": "अंतर्राष्ट्रीय महिला दिवस",
+      "date": "2027-03-08",
+      "region": "Global"
+    },
+    {
+      "id": "canada-day",
+      "card_slug": "canada-day",
+      "title_en": "Canada Day",
+      "title_hi": "कनाडा दिवस",
+      "date": "2027-07-01",
+      "region": "Canada"
+    },
+    {
+      "id": "memorial-day",
+      "card_slug": "memorial-day",
+      "title_en": "Memorial Day",
+      "title_hi": "मेमोरियल डे (अमेरिका)",
+      "date": "2027-05-31",
+      "region": "United States"
+    },
+    {
+      "id": "veterans-day",
+      "card_slug": "veterans-day",
+      "title_en": "Veterans & Remembrance Day",
+      "title_hi": "वेटेरन्स व स्मरण दिवस",
+      "date": "2027-11-11",
+      "region": "US, UK & Commonwealth"
+    },
+    {
+      "id": "boxing-day",
+      "card_slug": "boxing-day",
+      "title_en": "Boxing Day",
+      "title_hi": "बॉक्सिंग डे",
+      "date": "2027-12-26",
+      "region": "UK, Canada & Australia"
+    },
+    {
+      "id": "bonfire-night",
+      "card_slug": "bonfire-night",
+      "title_en": "Bonfire Night (Guy Fawkes)",
+      "title_hi": "बॉन्फायर नाइट (यूके)",
+      "date": "2027-11-05",
+      "region": "United Kingdom"
+    },
+    {
+      "id": "australia-day",
+      "card_slug": "australia-day",
+      "title_en": "Australia Day",
+      "title_hi": "ऑस्ट्रेलिया दिवस",
+      "date": "2027-01-26",
+      "region": "Australia"
+    },
+    {
+      "id": "anzac-day",
+      "card_slug": "anzac-day",
+      "title_en": "ANZAC Day",
+      "title_hi": "एन्ज़ैक डे (ऑस्ट्रेलिया)",
+      "date": "2027-04-25",
+      "region": "Australia & New Zealand"
+    },
+    {
+      "id": "harmony-day",
+      "card_slug": "harmony-day",
+      "title_en": "Harmony Day",
+      "title_hi": "हार्मनी डे (ऑस्ट्रेलिया)",
+      "date": "2027-03-21",
+      "region": "Australia"
+    }
+  ]
+}
