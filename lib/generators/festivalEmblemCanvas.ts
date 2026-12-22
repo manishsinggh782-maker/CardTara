@@ -71,6 +71,7 @@ const HEADLINE_MAP: Record<GreetingOccasionId, string> = {
   janmashtami: 'Happy Krishna Janmashtami',
   dussehra: 'Happy Dussehra · Vijayadashami',
   'karva-chauth': 'Happy Karva Chauth',
+  'kisan-diwas': 'Happy Kisan Diwas · 23 Dec',
 };
 
 export function getFestivalHeadline(
@@ -153,6 +154,7 @@ export function resolveCenterpieceKind(
     case 'chhath-puja':
     case 'makar-sankranti':
     case 'pongal':
+    case 'kisan-diwas':
     case 'australia-day':
     case 'harmony-day':
       return 'sun';

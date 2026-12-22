@@ -103,6 +103,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Tag der Bauern)',
   },
   fr: {
     'new-year-2027': 'Nouvel An 2027',
@@ -158,6 +159,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Journée des Agriculteurs)',
   },
   es: {
     'new-year-2027': 'Año Nuevo 2027',
@@ -213,6 +215,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Día del Agricultor)',
   },
   pt: {
     'new-year-2027': 'Ano Novo 2027',
@@ -268,6 +271,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Dia do Agricultor)',
   },
   id: {
     'new-year-2027': 'Tahun Baru 2027',
@@ -323,6 +327,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Hari Petani India)',
   },
   ja: {
     'new-year-2027': '新年 2027',
@@ -378,6 +383,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'クリシュナ・ジャンマシュタミ',
     'dussehra': 'ダシェラー祭 (Vijayadashami)',
     'karva-chauth': 'カルワ・チャウト',
+    'kisan-diwas': 'キサン・ディワス（インド農民の日）',
   },
   zh: {
     'new-year-2027': '2027新年',
@@ -433,6 +439,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': '克里希纳诞辰节 (Janmashtami)',
     'dussehra': '十胜节 (Dussehra)',
     'karva-chauth': '卡瓦巧斯节 (Karva Chauth)',
+    'kisan-diwas': '印度农民节 (Kisan Diwas)',
   },
   ar: {
     'new-year-2027': 'رأس السنة 2027',
@@ -488,6 +495,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'كريشنا جانماشتامي',
     'dussehra': 'دوسيهرا (فيجاياداشامي)',
     'karva-chauth': 'كارفا تشاوث',
+    'kisan-diwas': 'كيسان ديواس (يوم المزارعين)',
   },
   it: {
     'new-year-2027': 'Capodanno 2027',
@@ -543,6 +551,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Krishna Janmashtami',
     'dussehra': 'Dussehra (Vijayadashami)',
     'karva-chauth': 'Karva Chauth',
+    'kisan-diwas': 'Kisan Diwas (Giornata degli Agricoltori)',
   },
   ru: {
     'new-year-2027': 'Новый Год 2027',
@@ -598,6 +607,7 @@ const LANG_OCCASION_NAMES: Record<Exclude<Language, 'en' | 'hi'>, Record<string,
     'janmashtami': 'Кришна Джанмаштами',
     'dussehra': 'Дуссехра (Виджаядашами)',
     'karva-chauth': 'Карва Чоут',
+    'kisan-diwas': 'Кисан Дивас (День фермеров)',
   },
 };
 
@@ -2684,6 +2694,69 @@ export const GREETING_OCCASION_PAGES: OccasionSeoPage[] = [
       description: '18 अक्टूबर 2027 को करवा चौथ के लिए चाँद-छलनी व पूजा थाली की HD तस्वीरों, कपल फोटो फ्रेम और हिंदी शायरी के साथ कार्ड व व्हाट्सएप स्टेटस वीडियो फ्री बनाएं।',
       h1: 'करवा चौथ 2027 ग्रीटिंग कार्ड व चांद बधाई स्टूडियो',
       subtitle: 'छलनी से चाँद व सजी पूजा थाली की असली तस्वीरों, अपनी कपल फोटो और रोमांटिक हिंदी शायरी के साथ करवा चौथ कार्ड तुरंत बनाएं।',
+    },
+  },
+  {
+    slug: 'kisan-diwas',
+    occasionId: 'kisan-diwas',
+    badge: 'Kisan Diwas · 23 Dec 2026',
+    title: 'Kisan Diwas Greeting Card Maker & Poster Templates (23 Dec) – CardTara',
+    description:
+      'Create free Kisan Diwas (National Farmers’ Day, 23 December 2026) greeting cards, WhatsApp status posters & photo frames with 6 HD wheat field templates, Hindi shayari, English wishes & instant PNG/PDF download.',
+    h1: 'Kisan Diwas (National Farmers’ Day) Greeting Card & Poster Maker',
+    subtitle:
+      'Design personalized 23 December Kisan Diwas greeting cards, Jai Jawan Jai Kisan posters & 9:16 WhatsApp status images with your name, photo, and Hindi or English wishes.',
+    keywords: [
+      'kisan diwas greeting card maker',
+      'national farmers day card maker',
+      'kisan diwas poster maker online free',
+      'kisan diwas wishes in hindi',
+      '23 december kisan diwas card',
+      'jai jawan jai kisan greeting card',
+      'farmers day india status maker',
+      'kisan diwas photo frame download',
+      'किसान दिवस ग्रीटिंग कार्ड मेकर',
+      'राष्ट्रीय किसान दिवस पोस्टर कैसे बनाएं',
+    ],
+    highlights: [
+      '6 ready-made Kisan Diwas HD templates: Golden Wheat Sunrise, Harvest Grain & Diya, Mustard Fields & Tractor, 9:16 WhatsApp Status & Tribute Poster',
+      'Built-in Hindi, Hinglish & English Kisan Diwas wishes, shayari, and Chaudhary Charan Singh birth anniversary tribute text',
+      'Add your photo & name 100% locally in your browser — download crisp HD PNG, JPG, PDF, or animated Live GIF free with no watermark',
+      'Covers Portrait, Square, Landscape Poster & 9:16 WhatsApp Story/Reels formats ready to share immediately',
+    ],
+    faqs: [
+      {
+        question: 'When is Kisan Diwas (National Farmers’ Day) celebrated in India?',
+        answer:
+          'Kisan Diwas (National Farmers’ Day) is celebrated every year on 23 December in India to honor the birth anniversary of former Prime Minister Chaudhary Charan Singh and salute the tireless contribution of farmers across the nation.',
+      },
+      {
+        question: 'Can I make a Kisan Diwas poster or greeting card with my photo and name?',
+        answer:
+          'Yes! Pick any of the 6 free Kisan Diwas templates, add your photo in the Photo Studio tab, enter your name or custom Hindi/English greeting, and download an HD PNG, PDF, Live GIF, or WebM status video instantly.',
+      },
+      {
+        question: 'Are Hindi Kisan Diwas wishes and shayari included?',
+        answer:
+          'Yes. The editor includes ready-to-use Hindi shayari, formal tribute messages, Hinglish WhatsApp status lines, and English greetings featuring Jai Jawan, Jai Kisan.',
+      },
+      {
+        question: 'Is there any watermark or signup required to download?',
+        answer:
+          'No. All Kisan Diwas greeting cards, posters, and status downloads are 100% free with zero signup and zero server upload — everything runs privately inside your browser.',
+      },
+      {
+        question: 'Which formats work best for WhatsApp Status and Instagram Reels?',
+        answer:
+          'Choose the 9:16 Story aspect ratio for WhatsApp Status and Instagram Reels, Square (1:1) for Facebook/Instagram feed posts, Portrait (4:5) for greeting cards, or Landscape (16:9) for school/office tribute banners.',
+      },
+    ],
+    hi: {
+      badge: 'राष्ट्रीय किसान दिवस · 23 दिसंबर',
+      title: 'किसान दिवस ग्रीटिंग कार्ड, पोस्टर व फोटो स्टेटस मेकर (23 दिसंबर) – CardTara',
+      description: '23 दिसंबर राष्ट्रीय किसान दिवस (चौधरी चरण सिंह जयंती) के लिए सुनहरे गेहूं व सरसों के खेतों की 6 HD टेम्पलेट्स, अपनी फोटो, नाम व हिंदी शायरी के साथ फ्री कार्ड और व्हाट्सएप स्टेटस बनाएं।',
+      h1: 'किसान दिवस (23 दिसंबर) ग्रीटिंग कार्ड व पोस्टर मेकर',
+      subtitle: 'जय जवान, जय किसान! अपनी फोटो, नाम और हिंदी/अंग्रेजी शुभकामनाओं के साथ 23 दिसंबर किसान दिवस के लिए HD पोस्टर, ग्रीटिंग कार्ड व 9:16 व्हाट्सएप स्टेटस फ्री बनाएं।',
     },
   },
 ];

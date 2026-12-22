@@ -176,6 +176,7 @@ const INDIA_OCCASIONS_SET = new Set<GreetingOccasionId>([
   'janmashtami',
   'dussehra',
   'karva-chauth',
+  'kisan-diwas',
 ]);
 
 const GLOBAL_HOLIDAY_SET = new Set<GreetingOccasionId>([

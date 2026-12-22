@@ -53,7 +53,8 @@ export type GreetingOccasionId =
   | 'kanwar-yatra'
   | 'janmashtami'
   | 'dussehra'
-  | 'karva-chauth';
+  | 'karva-chauth'
+  | 'kisan-diwas';
 
 export type GreetingMessageCategory =
   | 'new-year'
@@ -167,7 +168,10 @@ export type GreetingSceneId =
   | 'in-janmashtami-krishna-flute'
   | 'in-janmashtami-dahi-handi'
   | 'in-karva-chauth-moon-sieve'
-  | 'in-karva-chauth-thali-diyas';
+  | 'in-karva-chauth-thali-diyas'
+  | 'in-kisan-diwas-wheat-sunrise'
+  | 'in-kisan-diwas-harvest-hands'
+  | 'in-kisan-diwas-tractor-fields';
 
 export interface GreetingSceneBackdrop {
   id: GreetingSceneId;
@@ -410,6 +414,24 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     id: 'in-karva-chauth-thali-diyas',
     label: 'Karva Chauth Pooja Thali & Diyas',
     imageSrc: '/cards/scenes/in-karva-chauth-thali-diyas.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kisan-diwas-wheat-sunrise',
+    label: 'Kisan Diwas Golden Wheat Sunrise',
+    imageSrc: '/cards/scenes/in-kisan-diwas-wheat-sunrise.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kisan-diwas-harvest-hands',
+    label: 'Kisan Diwas Harvest Grain & Diya',
+    imageSrc: '/cards/scenes/in-kisan-diwas-harvest-hands.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kisan-diwas-tractor-fields',
+    label: 'Kisan Diwas Mustard Fields & Tractor',
+    imageSrc: '/cards/scenes/in-kisan-diwas-tractor-fields.jpg',
     occasionGroup: 'india-festive',
   },
 ];
@@ -1386,6 +1408,22 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
       'चाँद की चांदनी और छलनी की ओट से मिले अखंड सौभाग्य का वरदान! शुभ करवा चौथ 2027, {name}। 🌙🪔',
     seoSlug: 'karva-chauth',
   },
+  {
+    id: 'kisan-diwas',
+    label: 'Kisan Diwas (Farmers’ Day)',
+    shortLabel: 'Kisan Diwas',
+    emoji: '🌾',
+    defaultBadge: 'HAPPY KISAN DIWAS · 23 DEC',
+    defaultSubtitle: 'National Farmers’ Day · जय जवान, जय किसान',
+    defaultTheme: 'emerald-luxe',
+    defaultEffect: 'sparkles',
+    defaultSticker: 'sun',
+    defaultBgScene: 'in-kisan-diwas-wheat-sunrise',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'राष्ट्रीय किसान दिवस (23 दिसंबर) की हार्दिक शुभकामनाएं, {name}! हमारे अन्नदाता किसानों के परिश्रम, त्याग और समृद्धि को शत-शत नमन। जय जवान, जय किसान! 🌾🙏',
+    seoSlug: 'kisan-diwas',
+  },
 ];
 
 export const GREETING_THEMES: GreetingTheme[] = [
@@ -2227,6 +2265,14 @@ export const GREETING_WISHES: GreetingWishItem[] = [
   { id: 'in-karva-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'चाँद की रोशनी यह पैगाम लाई है, आपके जीवन में खुशियों की बहार आई है — शुभ करवा चौथ, {name}! ❤️🌙' },
   { id: 'in-karva-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Chand nikla aur dua qubool hui! Happy Karva Chauth 2027, {name} — hamesha khush aur saath raho! 🌙✨' },
   { id: 'in-karva-4', category: 'festive', lang: 'english', tone: 'romantic', length: 'medium', text: 'Happy Karva Chauth, {name}! Wishing you moonlight blessings, heartfelt devotion, and a lifetime of love and togetherness. 🌙❤️' },
+  { id: 'in-kisan-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'राष्ट्रीय किसान दिवस की हार्दिक शुभकामनाएं, {name}! जो मिट्टी में सोना उगाते हैं और पूरे देश का पेट भरते हैं, उन सभी अन्नदाता किसानों को शत-शत नमन। जय जवान, जय किसान! 🌾🙏' },
+  { id: 'in-kisan-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'धूप हो या बारिश, हर मौसम से लड़कर जो खेतों में हरियाली लाता है — वही असली अन्नदाता, भारत की शान कहलाता है। शुभ किसान दिवस, {name}! 🌾✨' },
+  { id: 'in-kisan-3', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'खेतों की मिट्टी में जिसकी खुशबू बसती है, उसी किसान की मेहनत से हर थाली सजती है। 23 दिसंबर किसान दिवस की बधाई, {name}! 🌅🌾' },
+  { id: 'in-kisan-4', category: 'festive', lang: 'hindi', tone: 'whatsapp', length: 'short', text: 'जय जवान, जय किसान! 🌾 23 दिसंबर राष्ट्रीय किसान दिवस की हार्दिक शुभकामनाएं, {name}। देश के हर अन्नदाता को सलाम! 🇮🇳🙏' },
+  { id: 'in-kisan-5', category: 'festive', lang: 'hindi', tone: 'formal', length: 'medium', text: 'पूर्व प्रधानमंत्री व किसान मसीहा चौधरी चरण सिंह जी की जयंती एवं राष्ट्रीय किसान दिवस पर सभी अन्नदाताओं को हार्दिक नमन व शुभकामनाएं, {name}! 🙏🌾' },
+  { id: 'in-kisan-6', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Jai Jawan, Jai Kisan! 🌾 Happy Kisan Diwas 2026, {name}! Desh ke har annadata ko dil se salaam. 🇮🇳✨' },
+  { id: 'in-kisan-7', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Kisan Diwas (National Farmers’ Day), {name}! Today we honor the dedication, resilience, and tireless hands of farmers who nourish our nation every day. 🌾🙏' },
+  { id: 'in-kisan-8', category: 'festive', lang: 'english', tone: 'formal', length: 'medium', text: 'On 23 December — Kisan Diwas, remembering Chaudhary Charan Singh and saluting every farmer whose hard work feeds millions and keeps our fields green. Warm wishes, {name}! 🌾🇮🇳' },
 ];
 
 export interface ReadyMadeTemplate {

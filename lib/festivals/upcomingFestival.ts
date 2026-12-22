@@ -157,9 +157,22 @@ const OCCASION_TO_IMAGE: Record<GreetingOccasionId, string> = {
   'harmony-day': '/cards/scenes/au-harmony-day-orange.jpg',
   'magh-mela-2027': '/cards/scenes/in-magh-mela-aarti.jpg',
   'kanwar-yatra': '/cards/scenes/in-kanwar-yatra-haridwar.jpg',
+  'kisan-diwas': '/cards/scenes/in-kisan-diwas-wheat-sunrise.jpg',
 };
 
 const LATE_2026_EVENTS: FestivalEventWindow[] = [
+  {
+    id: 'kisan-diwas-2026',
+    occasionId: 'kisan-diwas',
+    cardSlug: 'kisan-diwas',
+    titleEn: 'Kisan Diwas (Farmers’ Day)',
+    titleHi: 'राष्ट्रीय किसान दिवस',
+    startDate: '2026-12-23',
+    endDate: '2026-12-23',
+    region: 'India',
+    imageSrc: '/cards/scenes/in-kisan-diwas-wheat-sunrise.jpg',
+    hasDiyaGlow: false,
+  },
   {
     id: 'christmas-2026',
     occasionId: 'christmas',
